@@ -6,9 +6,9 @@
 [![GitHub forks](https://img.shields.io/github/forks/sightsdev/sights)](https://github.com/sightsdev/sights/network)
 
 > [!CAUTION]
-> This repository contains **SIGHTS 1.0**.\
-> 1.0 is **End-of-Life** and will recieve **no further support or updates** by the Semi-Autonomous Rescue Team.\
-> 2.0 is being built from the ground up, and will be ready to supersede v1 soon. See [sightsdev/sights-v2](https://github.com/sightsdev/sights-v2).
+> This repository contains **SIGHTS v1**.\
+> v1 is **End-of-Life** and will receive **no further support or updates** by the Semi-Autonomous Rescue Team.\
+> See [sightsdev/sights-v2](https://github.com/sightsdev/sights-v2).
 
 Sights is a complete teleoperation interface for a wide range of robotics hardware.
 
