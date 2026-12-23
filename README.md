@@ -96,7 +96,7 @@ Then visit the robot's IP address in any web browser on the same network.
 
 ## Documentation
 
-Documentation can be found at [https://sights.js.org](https://sights.js.org).
+Documentation can be found at [https://sightsdev.github.io/docs/sights-legacy](https://sightsdev.github.io/docs/sights-legacy)
 
 It can also be accessed through the Sights interface itself, even without an internet connection.
 
