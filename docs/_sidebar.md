@@ -8,7 +8,4 @@
 - [JS Libraries](js_libraries.md)
 - [Changelog](changelog.md)
 - **Links**
-- [![Sights Development Website](assets/logo.svg)Sights Development Website](https://www.sights.dev/)
-- [![S.A.R.T. Website](assets/logo.svg)S.A.R.T. Website](https://www.sfxrescue.com/)
 - [![GitHub](assets/github.svg)GitHub](https://www.github.com/sightsdev/)
-- [![Thingiverse](assets/thingiverse.svg)Thingiverse](https://www.thingiverse.com/SFXRescue/designs)
